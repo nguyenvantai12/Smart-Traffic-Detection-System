@@ -32,10 +32,16 @@
     - Confusion Matrix.
 - Phân tích tốc độ (FPS/Inference time).
 
-## 6. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN (CONCLUSION)
-- Ưu điểm và hạn chế.
-- Hướng mở rộng: Nhận diện biển số xe (ALPR), Đếm lưu lượng giao thông tự động.
+## 6. NHẬN DIỆN BIỂN SỐ XE VÀ XÁC ĐỊNH TỈNH THÀNH (ALPR & PROVINCE MAPPING)
+- Quy trình phát hiện biển số xe (YOLOv8-License-Plate-Detector).
+- Trích xuất ký tự OCR (EasyOCR).
+- Bộ lọc tích lũy ổn định biển số (Temporal Voting).
+- Ánh xạ đầu số nhận diện ra 63 tỉnh thành Việt Nam.
+
+## 7. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN (CONCLUSION)
+- Ưu điểm và hạn chế của hệ thống.
+- Hướng mở rộng: Phát triển giao diện Web Dashboard tương tác bằng Streamlit.
 
 ## PHỤ LỤC (APPENDIX)
-- Hướng dẫn cài đặt và chạy code.
-- Demo video results.
+- Hướng dẫn cài đặt và khởi chạy Pipeline ALPR (`scripts/alpr_pipeline.py`).
+- Demo video results (`outputs/alpr_cameracongsaubvc.mp4`).

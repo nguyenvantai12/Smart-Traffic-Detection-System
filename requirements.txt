@@ -1,0 +1,15 @@
+# Full pipeline and dashboard dependencies.
+# Recorded from the local environment; fresh-environment installation is not yet verified.
+-r requirements-dashboard.txt
+numpy==2.4.6
+opencv-python==4.13.0.92
+ultralytics==8.4.46
+torch==2.11.0
+torchvision==0.26.0
+easyocr==1.7.2
+tqdm==4.67.1
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+
+# PaddleOCR is optional. Use --ocr_engine easyocr for the documented setup.
+# The PaddleOCR wrapper needs separate compatibility validation; see README.md.

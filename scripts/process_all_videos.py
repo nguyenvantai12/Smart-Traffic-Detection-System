@@ -14,29 +14,22 @@ def run_batch():
     
     print(f"Found {len(video_files)} videos to process.")
 
-    for video in video_files:
-        video_path = os.path.join(videos_dir, video)
-        # Generate output name: video_name_result.mp4
-        output_name = os.path.splitext(video)[0] + "_result.mp4"
-        output_path = os.path.join(output_dir, output_name)
-        
-        print(f"\n" + "="*50)
-        print(f"Processing: {video}")
-        print(f"Output: {output_path}")
-        print("="*50)
-        
-        cmd = [
-            "python", "scripts/track_and_detect.py",
-            "--video", video_path,
-            "--model", model,
-            "--output", output_path,
-            "--limit", str(limit)
-        ]
-        
-        try:
-            subprocess.run(cmd, check=True)
-        except subprocess.CalledProcessError as e:
-            print(f"Error processing {video}: {e}")
+    # Call count_vehicles.py once for the entire directory to get a consolidated report
+    cmd = [
+        "python", "scripts/count_vehicles.py",
+        "--videos_dir", videos_dir,
+        "--model", model,
+        "--output_dir", output_dir
+    ]
+    
+    print(f"\n" + "="*50)
+    print(f"Starting consolidated batch processing...")
+    print("="*50)
+    
+    try:
+        subprocess.run(cmd, check=True)
+    except subprocess.CalledProcessError as e:
+        print(f"Error during batch processing: {e}")
 
 if __name__ == "__main__":
     run_batch()

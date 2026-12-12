@@ -1,0 +1,4 @@
+# Versions recorded from the local development environment.
+streamlit==1.50.0
+pandas==2.3.2
+plotly==6.3.0

@@ -20,3 +20,20 @@ Thumbs.db
 # IDEs
 .vscode/
 .idea/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Training artifacts and large media
+models/
+*.mp4
+*.avi
+*.mov
+
+# Local assistant/tool runtime files
+.github/modernize/.runtime/
