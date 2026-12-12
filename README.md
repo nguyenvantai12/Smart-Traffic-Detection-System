@@ -175,7 +175,6 @@ scripts/
   train.py                   Huấn luyện YOLO
   evaluate.py                Đánh giá mô hình phát hiện
 report/                       Ghi chú dự án và đề cương báo cáo
-docs/github-upload-guide.md   Hướng dẫn cập nhật GitHub và nội dung CV
 ```
 
 Một số ghi chú trong `report/` mô tả các tính năng dự kiến phát triển. README này mô tả phần triển khai hiện tại.
